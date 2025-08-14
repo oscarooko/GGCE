@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 21
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "GGCE_Scripts", "GGCE_Scripts.ssmssqlproj", "{C1744DC8-0255-93FE-2BDB-98592AC61E07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1744DC8-0255-93FE-2BDB-98592AC61E07}.Default|Default.ActiveCfg = Default
+		{4D9A469C-BD4F-48EF-9AF8-CB0516E0B544}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EEFA8130-2FC7-4B9F-A152-CEAB6C5A8E48}
+	EndGlobalSection
+EndGlobal

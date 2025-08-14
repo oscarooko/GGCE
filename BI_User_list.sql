@@ -1,0 +1,6 @@
+SELECT [user_name]
+      ,[is_enabled]
+      ,[cooperator_id]
+      ,[id]
+      ,[provider]
+  FROM [dbo].[sys_user]
